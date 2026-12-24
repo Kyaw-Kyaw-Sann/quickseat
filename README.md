@@ -1,8 +1,14 @@
 # QuickSeat Backend
 
-QuickSeat is a multi-cinema ticket-booking REST API built as a job-ready backend portfolio project. Customers can browse movies, select a cinema/showtime/seats, temporarily hold seats, complete a mock payment, retrieve QR/PDF tickets, and enter the cinema with a single-use QR ticket.
+QuickSeat is a multi-cinema ticket-booking REST API built as a backend portfolio project. Customers can browse movies, select a cinema/showtime/seats, temporarily hold seats, complete a mock payment, retrieve QR/PDF tickets, and enter the cinema with a single-use QR ticket.
 
-The backend is complete and ready for Next.js frontend integration.
+> **Related Links:** [Case Study](https://kyawkyawhsan.vercel.app/projects/quickseat) · [Frontend Repo](https://github.com/Kyaw-Kyaw-Sann/quickseat-frontend)
+
+## Preview
+
+| Interactive Seat Map | Generated QR Ticket |
+| --- | --- |
+| ![QuickSeat Seat Map](https://kyawkyawhsan.vercel.app/images/projects/quickseat/s15.png) | ![QuickSeat QR Ticket](https://kyawkyawhsan.vercel.app/images/projects/quickseat/s19.png) |
 
 ## Why this project is interesting
 
@@ -51,7 +57,7 @@ java -version
 ### 1. Clone the repository
 
 ```powershell
-git clone <repository-url>
+git clone https://github.com/Kyaw-Kyaw-Sann/quickseat.git
 cd quickseat
 ```
 
